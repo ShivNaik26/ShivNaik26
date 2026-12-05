@@ -7,6 +7,14 @@
 </p>
 
 <p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:020617,25:0F172A,55:1D4ED8,80:2563EB,100:06B6D4&text=Shivaprasad%20Naik&fontColor=FFFFFF&fontSize=52&fontAlignY=45&desc=Cloud%20%7C%20DevOps%20%7C%20Automation&descAlignY=65&descSize=19&animation=fadeIn"
+    width="100%"
+    alt="Shivaprasad Naik - Cloud and DevOps Engineer"
+  />
+</p>
+
+<p align="center">
   <a href="https://github.com/ShivNaik26">
     <img src="https://komarev.com/ghpvc/?username=ShivNaik26&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
   </a>
