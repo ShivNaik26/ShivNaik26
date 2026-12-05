@@ -1,4 +1,3 @@
-
 # Hi, I'm Shivaprasad Naik 👋
 
 <h3 align="center">Cloud & DevOps Engineer | AWS & Azure Certified</h3>
@@ -97,14 +96,10 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 
 ---
 
-
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg">
-    <img src="./assets/overview.light.svg" width="100%" alt="GitHub Statistics">
-  </picture>
+  <img src="./profile/stats.svg" width="100%" alt="GitHub Statistics" />
 </p>
 
 ---
@@ -112,10 +107,7 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg">
-    <img src="./assets/contributions.light.svg" width="100%" alt="GitHub Contribution Streak">
-  </picture>
+  <img src="./profile/streak.svg" width="100%" alt="GitHub Contribution Streak" />
 </p>
 
 ---
@@ -123,10 +115,7 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 ## 💻 Most Used Languages
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg">
-    <img src="./assets/languages.light.svg" width="100%" alt="Most Used Languages">
-  </picture>
+  <img src="./profile/top-langs.svg" width="100%" alt="Most Used Languages" />
 </p>
 
 ---
@@ -134,12 +123,12 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 ## 📈 Contribution Activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/momentum.dark.svg">
-    <img src="./assets/momentum.light.svg" width="100%" alt="Contribution Activity">
-  </picture>
+  <a href="https://github.com/ShivNaik26">
+    View my GitHub contribution calendar and activity
+  </a>
 </p>
 
+---
 
 ## 📫 Connect with Me
 
