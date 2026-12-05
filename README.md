@@ -119,14 +119,17 @@ Explore additional hands-on infrastructure and automation projects.
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivNaik26&theme=github-compact&hide_border=true&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF" width="100%" alt="GitHub activity graph" />
+  <a href="https://github.com/ShivNaik26">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivNaik26&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF&area=true&hide_border=true&custom_title=Shivaprasad's%20GitHub%20Activity" width="100%" alt="GitHub Activity Graph" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/2563EB/ShivNaik26" width="100%" alt="GitHub contribution calendar" />
+  <img src="https://ghchart.rshah.org/2563EB/ShivNaik26" width="100%" alt="GitHub Contribution Calendar" />
 </p>
 
 ---
