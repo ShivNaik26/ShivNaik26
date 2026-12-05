@@ -1,0 +1,57 @@
+
+name: Update GitHub Profile Graphics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Create profile directory
+        run: mkdir -p profile
+
+      - name: Generate GitHub statistics
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=ShivNaik26&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=38BDF8
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=ShivNaik26&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate contribution streak
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=ShivNaik26&theme=dark&background=0D1117&hide_border=true&ring=38BDF8&fire=2563EB&currStreakLabel=58A6FF&disable_animations=true
+          path: profile/streak.svg
+
+      - name: Commit generated graphics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add profile/*.svg
+
+          if git diff --cached --quiet; then
+            echo "No profile graphics changes."
+          else
+            git commit -m "Update GitHub profile graphics"
+            git push
+          fi
