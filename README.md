@@ -1,57 +1,151 @@
-# Hi, I’m Shivaprasad Naik 👋
+# Hi, I'm Shivaprasad Naik 👋
 
-**AWS Certified Solutions Architect – Associate | Microsoft Certified: Azure Administrator Associate | Cloud & DevOps Engineer**
+<h3 align="center">Cloud & DevOps Engineer | AWS & Azure Certified</h3>
 
-MCA graduate building hands-on AWS, Azure, and DevOps infrastructure projects. Actively seeking Cloud Support and Junior DevOps roles in Hyderabad, Pune, or Bengaluru.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:0F172A,100:2563EB&text=Shivaprasad%20Naik&fontColor=FFFFFF&fontSize=42&fontAlignY=50&desc=Cloud%20%7C%20DevOps%20%7C%20Automation&descAlignY=70&descSize=16" width="100%" />
+</p>
 
-## 🎓 Certifications
+<p align="center">
+  <a href="https://github.com/ShivNaik26">
+    <img src="https://komarev.com/ghpvc/?username=ShivNaik26&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
+  </a>
+  <img src="https://img.shields.io/badge/Open%20to-Opportunities-2563EB?style=for-the-badge" />
+</p>
 
-**AWS Certified Solutions Architect – Associate**  
-Valid Until - June 2029
+---
 
-**Microsoft Certified: Azure Administrator Associate**  
-Credential ID: `E31EBC106F08D5AF`
+## 👨‍💻 About Me
+
+I'm an MCA graduate focused on Cloud Computing and DevOps engineering. I enjoy building cloud infrastructure, automating deployments, and working on practical projects.
+
+- ☁️ Working with AWS and Microsoft Azure
+- ⚙️ Building infrastructure using Terraform
+- 🐳 Learning and implementing Docker and Kubernetes
+- 🔄 Exploring CI/CD automation with Jenkins and GitHub Actions
+- 🐍 Working with Python and Linux
+- 🎯 Interested in Cloud Support and Junior DevOps opportunities
+
+---
+
+## 🏅 Certifications
+
+- **AWS Certified Solutions Architect – Associate**
+  - Valid until June 2029
+- **Microsoft Certified: Azure Administrator Associate**
+  - Credential ID: `E31EBC106F08D5AF`
+
+---
 
 ## 🚀 Featured Projects
 
-### ☁️ Automated AWS Infrastructure Deployment Pipeline
+### ☁️ AWS Infrastructure Deployment with Terraform
 
-Infrastructure-as-code project provisioning AWS resources with Terraform and deploying through a GitHub Actions CI/CD pipeline.
+Infrastructure as Code project for provisioning AWS resources and automating deployments.
 
-- VPC, EC2, and security groups provisioned using modular Terraform
-- Remote Terraform state managed in Amazon S3
-- GitHub Actions workflow automates deployment to EC2
-- 👉 [View repository](https://github.com/ShivNaik26/terraform-aws-project)
+- Terraform-based AWS infrastructure
+- VPC, EC2 and security groups
+- Amazon S3 remote state
+- GitHub Actions CI/CD integration
 
-### 🗄️ Serverless CRUD API — AWS Lambda + DynamoDB
+🔗 [View Repository](https://github.com/ShivNaik26/terraform-aws-project)
 
-A serverless REST API built with AWS Lambda (Python), API Gateway HTTP API, and DynamoDB.
+### 🐳 Docker Flask Application on AWS EC2
 
-- CRUD operations for a DynamoDB `Students` table
-- Handles HTTP API request routing
-- Resource-scoped IAM policies following least-privilege principles
-- 🔧 Repository coming soon
+A containerized Flask application with AWS EC2 deployment.
 
-## 🧠 Other Projects
+🔗 [View Repository](https://github.com/ShivNaik26/docker-flask-aws-ec2)
 
-### AI Productivity Analyzer
+### 🗄️ Serverless CRUD API
 
-AI-based system for tracking and analyzing productivity. 👉 [View repository](https://github.com/ShivNaik26/AI-productivity-Analyzer)
+A serverless backend built using Python, AWS Lambda, API Gateway HTTP API and DynamoDB.
 
-### SpeakUpTech
+- CRUD operations
+- HTTP API request routing
+- DynamoDB integration
+- IAM least-privilege permissions
 
-AI-based mock interview system using Flask, NLP, and emotion detection. 👉 [View repository](https://github.com/ShivNaik26/SpeakUptech)
+*Repository link will be added when published.*
 
-## 🛠️ Tech Stack
+### 🤖 AI Productivity Analyzer
 
-**Cloud:** AWS, Microsoft Azure  
-**AWS Services:** EC2, S3, IAM, VPC, Lambda, API Gateway, DynamoDB  
-**DevOps:** Terraform, GitHub Actions, CI/CD, Docker, Linux  
-**Languages:** Python, JavaScript, HTML, CSS  
+A Python and machine learning project that analyzes user activity and provides productivity insights.
+
+🔗 [View Repository](https://github.com/ShivNaik26/AI-productivity-Analyzer)
+
+### 🎤 SpeakUpTech
+
+An AI-based mock interview system using Flask, NLP and emotion detection.
+
+🔗 [View Repository](https://github.com/ShivNaik26/SpeakUptech)
+
+### 🛠️ AWS & DevOps Projects
+
+Explore additional hands-on infrastructure and automation projects.
+
+🔗 [View Repository](https://github.com/ShivNaik26/my-aws--devops-project)
+
+---
+
+## 🛠️ Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,azure,linux,python,docker,kubernetes,terraform,jenkins,ansible,github,git,bash,vscode&perline=7" />
+</p>
+
+**Cloud:** AWS, Microsoft Azure
+
+**AWS Services:** EC2, S3, IAM, VPC, Lambda, API Gateway, DynamoDB
+
+**DevOps:** Docker, Kubernetes, Terraform, Jenkins, GitHub Actions, CI/CD
+
+**Operating Systems:** Linux
+
+**Programming:** Python, JavaScript
+
 **Tools:** Git, GitHub, VS Code
 
-## 📫 Connect with Me
+---
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/shivaprasad-naik-0b6232304)
+## 📊 GitHub Statistics
 
-⭐ Currently building and shipping real-world cloud and DevOps projects. Open to Cloud Support and Junior DevOps opportunities.
+<p align="center">
+  <img src="https://gitshine.com/card/ShivNaik26?theme=dark" width="100%" alt="GitHub statistics, contributions and streaks" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ShivNaik26&theme=tokyonight&hide_border=true&background=0D1117" width="100%" alt="GitHub contribution streak" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivNaik26&theme=github-compact&hide_border=true&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF" width="100%" alt="GitHub activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/2563EB/ShivNaik26" width="100%" alt="GitHub contribution calendar" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shivaprasad-naik-0b6232304">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/ShivNaik26">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Building, learning, automating, and improving one project at a time.</i>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
