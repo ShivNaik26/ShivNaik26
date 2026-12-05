@@ -1,9 +1,10 @@
+
 # Hi, I'm Shivaprasad Naik 👋
 
 <h3 align="center">Cloud & DevOps Engineer | AWS & Azure Certified</h3>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:020617,30:0F172A,70:1D4ED8,100:06B6D4&text=Shivaprasad%20Naik&fontColor=FFFFFF&fontSize=46&fontAlignY=45&desc=Cloud%20%7C%20DevOps%20%7C%20Automation&descAlignY=68&descSize=17&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:020617,30:0F172A,70:1D4ED8,100:06B6D4&text=Shivaprasad%20Naik&fontColor=FFFFFF&fontSize=46&fontAlignY=45&desc=Cloud%20%7C%20DevOps%20%7C%20Automation&descAlignY=68&descSize=17" width="100%" />
 </p>
 
 <p align="center">
@@ -11,12 +12,6 @@
     <img src="https://komarev.com/ghpvc/?username=ShivNaik26&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
   </a>
   <img src="https://img.shields.io/badge/Open%20to-Opportunities-2563EB?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-Certified-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/DevOps-Automation-2496ED?style=flat-square&logo=docker&logoColor=white" />
 </p>
 
 ---
@@ -105,11 +100,7 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShivNaik26&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=38BDF8&rank_icon=github" width="100%" alt="GitHub Statistics" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivNaik26&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF" width="70%" alt="Most Used Languages" />
+  <img src="./assets/overview.svg" width="100%" alt="GitHub Overview Statistics" />
 </p>
 
 ---
@@ -117,7 +108,15 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ShivNaik26&theme=github-dark-blue&hide_border=true&border_radius=12&background=0D1117&ring=38BDF8&fire=2563EB&currStreakLabel=58A6FF" width="90%" alt="GitHub Contribution Streak" />
+  <img src="./assets/contributions.svg" width="100%" alt="GitHub Contribution Streak" />
+</p>
+
+---
+
+## 💻 Most Used Languages
+
+<p align="center">
+  <img src="./assets/languages.svg" width="100%" alt="Most Used Languages" />
 </p>
 
 ---
@@ -125,10 +124,8 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivNaik26&bg_color=0D1117&color=58A6FF&line=2563EB&point=38BDF8&area=true&hide_border=true&custom_title=Shivaprasad%27s%20GitHub%20Activity" width="100%" alt="GitHub Contribution Activity Graph" />
+  <img src="./assets/momentum.svg" width="100%" alt="GitHub Contribution Activity" />
 </p>
-
-### 📅 Contribution Calendar
 
 <p align="center">
   <img src="https://ghchart.rshah.org/2563EB/ShivNaik26" width="100%" alt="GitHub Contribution Calendar" />
