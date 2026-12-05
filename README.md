@@ -120,13 +120,17 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 
 ---
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
-  <a href="https://github.com/ShivNaik26">
-    View my GitHub contribution calendar and activity
-  </a>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=ShivNaik26&bg_color=0D1117&color=58A6FF&line=2563EB&point=38BDF8&area=true&hide_border=true&custom_title=Shivaprasad%27s%20GitHub%20Activity"
+    width="100%"
+    alt="Shivaprasad GitHub Contribution Activity"
+  />
 </p>
+
 
 ---
 
