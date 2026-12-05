@@ -21,7 +21,7 @@ I'm an MCA graduate focused on Cloud Computing and DevOps engineering. I enjoy b
 
 - ☁️ Working with AWS and Microsoft Azure
 - ⚙️ Building infrastructure using Terraform
-- 🐳 Learning and implementing Docker and Kubernetes
+- 🐳 Working with Docker and Kubernetes
 - 🔄 Exploring CI/CD automation with Jenkins and GitHub Actions
 - 🐍 Working with Python and Linux
 - 🎯 Interested in Cloud Support and Junior DevOps opportunities
@@ -110,22 +110,35 @@ Explore additional hands-on infrastructure and automation projects.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://gitshine.com/card/ShivNaik26?theme=dark" width="100%" alt="GitHub statistics, contributions and streaks" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ShivNaik26&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=2563EB" width="100%" alt="GitHub Statistics" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ShivNaik26&theme=tokyonight&hide_border=true&background=0D1117" width="100%" alt="GitHub contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShivNaik26&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="70%" alt="Top Languages" />
 </p>
 
 ---
 
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=ShivNaik26&theme=github-dark-blue&hide_border=true&border_radius=10"
+    width="85%"
+    alt="Shivaprasad's GitHub Contribution Streak"
+  />
+</p>
+
+---
 
 ## 📈 Contribution Activity
 
 <p align="center">
-  <a href="https://github.com/ShivNaik26">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShivNaik26&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF&area=true&hide_border=true&custom_title=Shivaprasad's%20GitHub%20Activity" width="100%" alt="GitHub Activity Graph" />
-  </a>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=ShivNaik26&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF&area=true&hide_border=true&custom_title=Shivaprasad%27s%20GitHub%20Activity"
+    width="100%"
+    alt="GitHub Activity Graph"
+  />
 </p>
 
 <p align="center">
