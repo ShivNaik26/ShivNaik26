@@ -97,10 +97,14 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="./assets/overview.svg" width="100%" alt="GitHub Overview Statistics" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg">
+    <img src="./assets/overview.light.svg" width="100%" alt="GitHub Statistics">
+  </picture>
 </p>
 
 ---
@@ -108,7 +112,10 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 ## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="./assets/contributions.svg" width="100%" alt="GitHub Contribution Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg">
+    <img src="./assets/contributions.light.svg" width="100%" alt="GitHub Contribution Streak">
+  </picture>
 </p>
 
 ---
@@ -116,7 +123,10 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 ## 💻 Most Used Languages
 
 <p align="center">
-  <img src="./assets/languages.svg" width="100%" alt="Most Used Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg">
+    <img src="./assets/languages.light.svg" width="100%" alt="Most Used Languages">
+  </picture>
 </p>
 
 ---
@@ -124,14 +134,12 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="./assets/momentum.svg" width="100%" alt="GitHub Contribution Activity" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/momentum.dark.svg">
+    <img src="./assets/momentum.light.svg" width="100%" alt="Contribution Activity">
+  </picture>
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/2563EB/ShivNaik26" width="100%" alt="GitHub Contribution Calendar" />
-</p>
-
----
 
 ## 📫 Connect with Me
 
