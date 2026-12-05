@@ -104,19 +104,19 @@ AI-based mock interview system using Flask, NLP, and emotion detection.
 
 ---
 
-## 🔥 GitHub Contribution Streak
+
+## 🔥 GitHub Statistics & Contribution Streak
 
 <p align="center">
-  <img src="./profile/streak.svg" width="100%" alt="GitHub Contribution Streak" />
+  <a href="https://gitshine.com/stats/ShivNaik26">
+    <img
+      src="https://gitshine.com/card/ShivNaik26?theme=dark"
+      width="100%"
+      alt="Shivaprasad GitHub Statistics and Contribution Streak"
+    />
+  </a>
 </p>
 
----
-
-## 💻 Most Used Languages
-
-<p align="center">
-  <img src="./profile/top-langs.svg" width="100%" alt="Most Used Languages" />
-</p>
 
 ---
 
